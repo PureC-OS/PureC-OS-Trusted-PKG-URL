@@ -36,6 +36,9 @@ maintainers; see [CONTRIBUTING.md](CONTRIBUTING.md#community-repositories).
 
 ## Packages
 
+The full list with versions, sizes, dependencies and the installed paths of
+every program and library is in [SOFTWARE.md](SOFTWARE.md).
+
 | Package | Description |
 |---|---|
 | `kernel` | The PureC OS kernel and its modules (releases of PureC-OS/PureC-OS) |

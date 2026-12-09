@@ -77,6 +77,8 @@ Before you report the work as done, go through the whole checklist, not just
    manifest in the PureC OS tree.
 6. **Signatures verified**, not just written (see below).
 7. **README** package table matches `repository.conf` and `registry.conf`.
+8. **SOFTWARE.md** is regenerated (`publish.py` does it; by hand:
+   `python3 mk/pkg/software_table.py --registry Trusted`).
 
 ## Checking signatures
 

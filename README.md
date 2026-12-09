@@ -53,6 +53,8 @@ maintainers; see [CONTRIBUTING.md](CONTRIBUTING.md#community-repositories).
 | `make` | GNU make |
 | `lua` | Lua scripting language |
 | `micropython` | Python for small systems |
+| `python` | Python 3 (CPython, static, with the standard library and `sqlite3`) |
+| `sqlite` | SQLite database engine: `sqlite3` shell, static library and headers |
 
 ## Testing a change locally
 

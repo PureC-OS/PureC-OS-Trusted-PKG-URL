@@ -50,7 +50,8 @@ every program and library is in [SOFTWARE.md](SOFTWARE.md).
 | `terminal` | Terminal emulator |
 | `settings` | System settings |
 | `vim` | Vi IMproved text editor |
-| `git` | Distributed version control (https through curl and wolfSSL) |
+| `git` | Distributed version control (https through curl and OpenSSL) |
+| `netsurf` | NetSurf web browser (https through curl and OpenSSL, JavaScript via Duktape) |
 | `wolfssl` | wolfSSL TLS library (development files) |
 | `tcc` | Tiny C compiler with its runtime and headers |
 | `make` | GNU make |

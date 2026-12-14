@@ -14,7 +14,7 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `doom` | 1.1.0-6 | Chocolate Doom with the Freedoom Phase 1 IWAD | 35.7 MiB | — | [archive](bin/doom/doom-1.1.0-6-x86_64.pkg.tar.gz) |
 | `files` | 1.0.2-1 | File manager (list and grid views, copy and move with progress) | 333.5 KiB | `libgui>=2.2.4`, `video-backend>=1.1.0`, `libc` | [archive](bin/files/files-1.0.2-1-x86_64.pkg.tar.gz) |
 | `gcc` | 16.2.0-3 | GNU C and C++ compiler (target x86_64-elf, C++ on libc++) | 131.4 MiB | `binutils`, `libc-dev` | [archive](bin/gcc/gcc-16.2.0-3-x86_64.pkg.tar.gz) |
-| `git` | 2.56.1-4 | Distributed version control | 15.8 MiB | — | [archive](bin/git/git-2.56.1-4-x86_64.pkg.tar.gz) |
+| `git` | 2.56.1-5 | Distributed version control | 25.7 MiB | — | [archive](bin/git/git-2.56.1-5-x86_64.pkg.tar.gz) |
 | `init` | 1.1.0-6 | PureC OS init, getty, service control and power commands | 3.8 MiB | — | [archive](bin/init/init-1.1.0-6-x86_64.pkg.tar.gz) |
 | `installer` | 1.1.0-6 | PureC OS system installer | 700.9 KiB | — | [archive](bin/installer/installer-1.1.0-6-x86_64.pkg.tar.gz) |
 | `libc` | 1.1.0-6 | PureC OS C library and dynamic loader (libpurec.so, ld-purec.so.1) | 1.2 MiB | — | [archive](bin/libc/libc-1.1.0-6-x86_64.pkg.tar.gz) |
@@ -28,6 +28,7 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `monitor` | 1.1.0-4 | Graphical system monitor | 281.2 KiB | `libc`, `libgui>=2.2.4`, `video-backend` | [archive](bin/monitor/monitor-1.1.0-4-x86_64.pkg.tar.gz) |
 | `nasm` | 3.02-2 | Netwide Assembler and disassembler | 3.1 MiB | — | [archive](bin/nasm/nasm-3.02-2-x86_64.pkg.tar.gz) |
 | `net-tools` | 1.1.0-6 | PureC OS network daemons and network utilities | 8.5 MiB | — | [archive](bin/net-tools/net-tools-1.1.0-6-x86_64.pkg.tar.gz) |
+| `netsurf` | 3.12-1 | NetSurf web browser | 10.8 MiB | — | [archive](bin/netsurf/netsurf-3.12-1-x86_64.pkg.tar.gz) |
 | `openssl` | 4.1.1-1 | OpenSSL TLS toolkit: openssl command, libssl and libcrypto (static) | 22.9 MiB | — | [archive](bin/openssl/openssl-4.1.1-1-x86_64.pkg.tar.gz) |
 | `pkg` | 1.3.0-6 | PureC OS package manager | 1.2 MiB | — | [archive](bin/pkg/pkg-1.3.0-6-x86_64.pkg.tar.gz) |
 | `python` | 3.14.10-1 | Python 3 programming language (CPython, static build with the standard library) | 21.3 MiB | — | [archive](bin/python/python-3.14.10-1-x86_64.pkg.tar.gz) |
@@ -337,6 +338,12 @@ Programs:
 - `/usr/bin/httpget`
 - `/usr/bin/httpsget`
 - `/usr/bin/iwxctl`
+
+### netsurf
+
+Programs:
+
+- `/usr/bin/netsurf`
 
 ### openssl
 

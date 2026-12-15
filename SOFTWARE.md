@@ -14,10 +14,10 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `doom` | 1.1.0-6 | Chocolate Doom with the Freedoom Phase 1 IWAD | 35.7 MiB | — | [archive](bin/doom/doom-1.1.0-6-x86_64.pkg.tar.gz) |
 | `files` | 1.0.2-1 | File manager (list and grid views, copy and move with progress) | 333.5 KiB | `libgui>=2.2.4`, `video-backend>=1.1.0`, `libc` | [archive](bin/files/files-1.0.2-1-x86_64.pkg.tar.gz) |
 | `gcc` | 16.2.0-3 | GNU C and C++ compiler (target x86_64-elf, C++ on libc++) | 131.4 MiB | `binutils`, `libc-dev` | [archive](bin/gcc/gcc-16.2.0-3-x86_64.pkg.tar.gz) |
-| `git` | 2.56.1-5 | Distributed version control | 25.7 MiB | — | [archive](bin/git/git-2.56.1-5-x86_64.pkg.tar.gz) |
+| `git` | 2.56.1-6 | Distributed version control | 25.7 MiB | — | [archive](bin/git/git-2.56.1-6-x86_64.pkg.tar.gz) |
 | `init` | 1.1.0-6 | PureC OS init, getty, service control and power commands | 3.8 MiB | — | [archive](bin/init/init-1.1.0-6-x86_64.pkg.tar.gz) |
 | `installer` | 1.1.0-6 | PureC OS system installer | 700.9 KiB | — | [archive](bin/installer/installer-1.1.0-6-x86_64.pkg.tar.gz) |
-| `libc` | 1.1.0-6 | PureC OS C library and dynamic loader (libpurec.so, ld-purec.so.1) | 1.2 MiB | — | [archive](bin/libc/libc-1.1.0-6-x86_64.pkg.tar.gz) |
+| `libc` | 1.1.0-7 | PureC OS C library, math library and dynamic loader (libpurec.so, libm.so.6, ld-purec.so.1) | 1.5 MiB | — | [archive](bin/libc/libc-1.1.0-7-x86_64.pkg.tar.gz) |
 | `libc-dev` | 2.1.0-1 | PureC libc headers and static libraries for compilers | 1.4 MiB | — | [archive](bin/libc-dev/libc-dev-2.1.0-1-x86_64.pkg.tar.gz) |
 | `libgui` | 2.2.4-1 | PureGUI toolkit: widgets, layout and windows on top of videod | 2.8 MiB | `video-backend>=1.1.0`, `libc` | [archive](bin/libgui/libgui-2.2.4-1-x86_64.pkg.tar.gz) |
 | `libpurecrypt` | 1.1.0-2 | PureC OS crypto library (SHA-1, SHA-512, AES, crypt) | 21.5 KiB | — | [archive](bin/libpurecrypt/libpurecrypt-1.1.0-2-x86_64.pkg.tar.gz) |
@@ -27,16 +27,16 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `micropython` | 1.0.0-4 | Python for small systems | 1.5 MiB | — | [archive](bin/micropython/micropython-1.0.0-4-x86_64.pkg.tar.gz) |
 | `monitor` | 1.1.0-4 | Graphical system monitor | 281.2 KiB | `libc`, `libgui>=2.2.4`, `video-backend` | [archive](bin/monitor/monitor-1.1.0-4-x86_64.pkg.tar.gz) |
 | `nasm` | 3.02-2 | Netwide Assembler and disassembler | 3.1 MiB | — | [archive](bin/nasm/nasm-3.02-2-x86_64.pkg.tar.gz) |
-| `net-tools` | 1.1.0-6 | PureC OS network daemons and network utilities | 8.5 MiB | — | [archive](bin/net-tools/net-tools-1.1.0-6-x86_64.pkg.tar.gz) |
-| `netsurf` | 3.12-1 | NetSurf web browser | 10.8 MiB | — | [archive](bin/netsurf/netsurf-3.12-1-x86_64.pkg.tar.gz) |
+| `net-tools` | 1.1.0-7 | PureC OS network daemons and network utilities | 8.6 MiB | — | [archive](bin/net-tools/net-tools-1.1.0-7-x86_64.pkg.tar.gz) |
+| `netsurf` | 3.12-2 | NetSurf web browser | 10.8 MiB | — | [archive](bin/netsurf/netsurf-3.12-2-x86_64.pkg.tar.gz) |
 | `openssl` | 4.1.1-1 | OpenSSL TLS toolkit: openssl command, libssl and libcrypto (static) | 22.9 MiB | — | [archive](bin/openssl/openssl-4.1.1-1-x86_64.pkg.tar.gz) |
-| `pkg` | 1.3.0-6 | PureC OS package manager | 1.2 MiB | — | [archive](bin/pkg/pkg-1.3.0-6-x86_64.pkg.tar.gz) |
+| `pkg` | 1.3.0-7 | PureC OS package manager | 1.2 MiB | — | [archive](bin/pkg/pkg-1.3.0-7-x86_64.pkg.tar.gz) |
 | `python` | 3.14.10-1 | Python 3 programming language (CPython, static build with the standard library) | 21.3 MiB | — | [archive](bin/python/python-3.14.10-1-x86_64.pkg.tar.gz) |
 | `settings` | 2.0.3-2 | System settings | 250.4 KiB | `libgui`, `video-backend>=1.1.0`, `libc` | [archive](bin/settings/settings-2.0.3-2-x86_64.pkg.tar.gz) |
 | `sh` | 1.1.0-6 | PureC OS command shell | 1.5 MiB | — | [archive](bin/sh/sh-1.1.0-6-x86_64.pkg.tar.gz) |
 | `sqlite` | 3.55.0-1 | SQLite database engine: sqlite3 shell, static library and headers | 10.5 MiB | — | [archive](bin/sqlite/sqlite-3.55.0-1-x86_64.pkg.tar.gz) |
 | `strace` | 1.1.0-4 | Graphical system call tracer | 289.9 KiB | `libc`, `libgui>=2.2.4`, `video-backend` | [archive](bin/strace/strace-1.1.0-4-x86_64.pkg.tar.gz) |
-| `system` | 1.1.0-6 | PureC OS system information and process utilities | 2.6 MiB | — | [archive](bin/system/system-1.1.0-6-x86_64.pkg.tar.gz) |
+| `system` | 1.1.0-7 | PureC OS system information and process utilities | 2.8 MiB | — | [archive](bin/system/system-1.1.0-7-x86_64.pkg.tar.gz) |
 | `tcc` | 0.9.28rc-4 | Tiny C compiler | 1.6 MiB | — | [archive](bin/tcc/tcc-0.9.28rc-4-x86_64.pkg.tar.gz) |
 | `terminal` | 2.0.3-2 | Terminal emulator (tabs, xterm-256color) | 151.4 KiB | `libgui`, `video-backend>=1.1.0`, `libc` | [archive](bin/terminal/terminal-2.0.3-2-x86_64.pkg.tar.gz) |
 | `userspace` | 3.0.0-1 | PureC OS desktop: shell, panels and applications on video-backend | 21.1 MiB | `video-backend>=1.3.0` | [archive](bin/userspace/userspace-3.0.0-1-x86_64.pkg.tar.gz) |
@@ -257,9 +257,11 @@ Programs:
 Libraries:
 
 - `/lib/ld-purec.so.1`
+- `/lib/libm.so`
+- `/lib/libm.so.6`
 - `/lib/libpurec.so`
 - `/lib/libpurec.so.2`
-- `/lib/libpurec.so.2.1.0`
+- `/lib/libpurec.so.2.2.0`
 
 ### libc-dev
 
@@ -407,6 +409,7 @@ Programs:
 - `/bin/cpuinfo`
 - `/bin/free`
 - `/bin/kill`
+- `/bin/pci`
 - `/bin/ps`
 - `/bin/system`
 - `/bin/trace`

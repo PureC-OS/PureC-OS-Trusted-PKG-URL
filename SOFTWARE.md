@@ -17,10 +17,11 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `git` | 2.56.1-6 | Distributed version control | 25.7 MiB | — | [archive](bin/git/git-2.56.1-6-x86_64.pkg.tar.gz) |
 | `init` | 1.1.0-6 | PureC OS init, getty, service control and power commands | 3.8 MiB | — | [archive](bin/init/init-1.1.0-6-x86_64.pkg.tar.gz) |
 | `installer` | 1.1.0-6 | PureC OS system installer | 700.9 KiB | — | [archive](bin/installer/installer-1.1.0-6-x86_64.pkg.tar.gz) |
-| `libc` | 1.1.0-7 | PureC OS C library, math library and dynamic loader (libpurec.so, libm.so.6, ld-purec.so.1) | 1.5 MiB | — | [archive](bin/libc/libc-1.1.0-7-x86_64.pkg.tar.gz) |
-| `libc-dev` | 2.1.0-1 | PureC libc headers and static libraries for compilers | 1.4 MiB | — | [archive](bin/libc-dev/libc-dev-2.1.0-1-x86_64.pkg.tar.gz) |
+| `libc` | 1.1.0-8 | PureC OS C library, math library and dynamic loader (libpurec.so, libm.so.6, ld-purec.so.1) | 1.5 MiB | — | [archive](bin/libc/libc-1.1.0-8-x86_64.pkg.tar.gz) |
+| `libc-dev` | 2.2.0-1 | PureC libc headers and static libraries for compilers | 1.6 MiB | — | [archive](bin/libc-dev/libc-dev-2.2.0-1-x86_64.pkg.tar.gz) |
 | `libgui` | 2.2.4-1 | PureGUI toolkit: widgets, layout and windows on top of videod | 2.8 MiB | `video-backend>=1.1.0`, `libc` | [archive](bin/libgui/libgui-2.2.4-1-x86_64.pkg.tar.gz) |
 | `libpurecrypt` | 1.1.0-2 | PureC OS crypto library (SHA-1, SHA-512, AES, crypt) | 21.5 KiB | — | [archive](bin/libpurecrypt/libpurecrypt-1.1.0-2-x86_64.pkg.tar.gz) |
+| `llvm` | 23.1.8-1 | LLVM compiler infrastructure: clang C/C++ compiler and lld linker (targets X86, AArch64) | 264.0 MiB | `gcc`, `libc-dev` | [archive](bin/llvm/llvm-23.1.8-1-x86_64.pkg.tar.gz) |
 | `login` | 2.0.2-2 | Graphical login screen (display manager) | 86.8 KiB | `libgui`, `video-backend>=1.1.0`, `libc`, `libpurecrypt` | [archive](bin/login/login-2.0.2-2-x86_64.pkg.tar.gz) |
 | `lua` | 5.4.8-4 | Lua scripting language | 1.6 MiB | — | [archive](bin/lua/lua-5.4.8-4-x86_64.pkg.tar.gz) |
 | `make` | 4.4.1-4 | GNU make | 1.2 MiB | — | [archive](bin/make/make-4.4.1-4-x86_64.pkg.tar.gz) |
@@ -267,6 +268,7 @@ Libraries:
 
 Libraries:
 
+- `/lib/libm.a`
 - `/lib/libpurec.a`
 - `/lib/libpurefs.a`
 
@@ -286,6 +288,18 @@ Libraries:
 - `/usr/lib/libpurecrypt.so`
 - `/usr/lib/libpurecrypt.so.1`
 - `/usr/lib/libpurecrypt.so.1.0.0`
+
+### llvm
+
+Programs:
+
+- `/usr/bin/clang`
+- `/usr/bin/clang++ -> clang`
+- `/usr/bin/ld.lld`
+- `/usr/bin/llvm-ar`
+- `/usr/bin/llvm-nm`
+- `/usr/bin/llvm-objdump`
+- `/usr/bin/llvm-ranlib`
 
 ### login
 

@@ -54,6 +54,7 @@ every program and library is in [SOFTWARE.md](SOFTWARE.md).
 | `netsurf` | NetSurf web browser (https through curl and OpenSSL, JavaScript via Duktape) |
 | `wolfssl` | wolfSSL TLS library (development files) |
 | `tcc` | Tiny C compiler with its runtime and headers |
+| `llvm` | LLVM 23: `clang`/`clang++` C and C++ compiler, `ld.lld` linker and `llvm-*` tools |
 | `make` | GNU make |
 | `lua` | Lua scripting language |
 | `micropython` | Python for small systems |

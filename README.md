@@ -52,6 +52,11 @@ every program and library is in [SOFTWARE.md](SOFTWARE.md).
 | `vim` | Vi IMproved text editor |
 | `git` | Distributed version control (https through curl and OpenSSL) |
 | `netsurf` | NetSurf web browser (https through curl and OpenSSL, JavaScript via Duktape) |
+| `ladybird` | Ladybird web browser, preview: heavy pages may not draw, no sound |
+| `qt6` | Qt 6: Core, Gui, Widgets and the PureC OS platform plugin |
+| `rust-std` | Rust standard library for the `x86_64-unknown-purec` target |
+| `libcxx` | Shared C++ library and unwinder (`libc++`, `libc++abi`, `libunwind`) |
+| `icu`, `fontconfig`, `freetype`, `harfbuzz`, `libpng`, `libjpeg-turbo`, `expat`, `brotli`, `zlib` | Shared libraries used by Qt and Ladybird |
 | `wolfssl` | wolfSSL TLS library (development files) |
 | `tcc` | Tiny C compiler with its runtime and headers |
 | `llvm` | LLVM 23: `clang`/`clang++` C and C++ compiler, `ld.lld` linker and `llvm-*` tools |

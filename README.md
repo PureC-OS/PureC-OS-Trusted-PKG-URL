@@ -52,6 +52,7 @@ every program and library is in [SOFTWARE.md](SOFTWARE.md).
 | `vim` | Vi IMproved text editor |
 | `git` | Distributed version control (https through curl and OpenSSL) |
 | `netsurf` | NetSurf web browser (https through curl and OpenSSL, JavaScript via Duktape) |
+| `notepad` | Text and hex editor with a disassembler and pseudo-C (releases of PureC-OS/PureC-notepad-OS, signed with its own key) |
 | `ladybird` | Ladybird web browser, preview: heavy pages may not draw, no sound |
 | `qt6` | Qt 6: Core, Gui, Widgets and the PureC OS platform plugin |
 | `rust-std` | Rust standard library for the `x86_64-unknown-purec` target |

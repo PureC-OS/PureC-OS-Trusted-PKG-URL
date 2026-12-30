@@ -41,7 +41,7 @@ do not edit by hand. Install any package with `pkg -S NAME`.
 | `net-tools` | 1.1.0-7 | PureC OS network daemons and network utilities | 8.6 MiB | — | [archive](bin/net-tools/net-tools-1.1.0-7-x86_64.pkg.tar.gz) |
 | `netsurf` | 3.12-2 | NetSurf web browser | 10.8 MiB | — | [archive](bin/netsurf/netsurf-3.12-2-x86_64.pkg.tar.gz) |
 | `openssl` | 4.1.1-1 | OpenSSL TLS toolkit: openssl command, libssl and libcrypto (static) | 22.9 MiB | — | [archive](bin/openssl/openssl-4.1.1-1-x86_64.pkg.tar.gz) |
-| `pkg` | 1.3.0-7 | PureC OS package manager | 1.2 MiB | — | [archive](bin/pkg/pkg-1.3.0-7-x86_64.pkg.tar.gz) |
+| `pkg` | 1.3.1-1 | PureC OS package manager | 1.2 MiB | — | [archive](bin/pkg/pkg-1.3.1-1-x86_64.pkg.tar.gz) |
 | `python` | 3.14.10-1 | Python 3 programming language (CPython, static build with the standard library) | 21.3 MiB | — | [archive](bin/python/python-3.14.10-1-x86_64.pkg.tar.gz) |
 | `qt6` | 6.12.0-1 | Qt 6 toolkit: Core, Gui, Widgets and the PureC OS platform plugin | 19.6 MiB | `fontconfig`, `freetype`, `harfbuzz`, `icu`, `libc>=1.1.0-9`, `libcxx`, `libjpeg-turbo`, `libpng`, `video-backend>=1.3.0`, `zlib` | [archive](bin/qt6/qt6-6.12.0-1-x86_64.pkg.tar.gz) |
 | `rust-std` | 1.100.1-1 | Rust standard library for the x86_64-unknown-purec target | 120.7 MiB | `libc>=1.1.0-9`, `libcxx` | [archive](bin/rust-std/rust-std-1.100.1-1-x86_64.pkg.tar.gz) |

@@ -50,6 +50,7 @@ every program and library is in [SOFTWARE.md](SOFTWARE.md).
 | `terminal` | Terminal emulator |
 | `settings` | System settings |
 | `vim` | Vi IMproved text editor |
+| `curl` | Command line tool for transferring data with URLs, `pkg` downloads with it |
 | `git` | Distributed version control (https through curl and OpenSSL) |
 | `netsurf` | NetSurf web browser (https through curl and OpenSSL, JavaScript via Duktape) |
 | `notepad` | Text and hex editor with a disassembler and pseudo-C (releases of PureC-OS/PureC-notepad-OS, signed with its own key) |
